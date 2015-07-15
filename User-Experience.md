@@ -13,4 +13,3 @@ In addition to settings dialog, user has the following widgets available onscree
 - Send button
 
 - Symmetric view - Off by default, user presses this button to view the alternate stream in parallel with the processed stream (i.e. translated sent messages and untranslated received messages). The use case here is language learning, to be able to see both original and translation for both sides of the conversation.
-
